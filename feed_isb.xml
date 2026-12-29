@@ -5,51 +5,49 @@
     <link>https://hapela.github.io/phishing-tracker</link>
     <description>Automatisch generierter Sicherheitsmeldungs-Feed</description>
     <language>de-de</language>
-    <lastBuildDate>Wed, 21 Oct 2026 08:19:31 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:46:46 GMT</lastBuildDate>
     
 <item>
-  <title>Ihre Rechnung 211651980 - Lexware Software &amp; Service</title>
-  <link>https://hapela.github.io/phishing-tracker/#meldung-2026-10-21-0657</link>
-  <guid isPermaLink="false">2026-10-21-0657-isb</guid>
-  <pubDate>Wed, 21 Oct 2026 10:04:00 GMT</pubDate>
+  <title>Persönliche Aufforderung</title>
+  <link>https://hapela.github.io/phishing-tracker/#meldung-2026-12-29-3786</link>
+  <guid isPermaLink="false">2026-12-29-3786-isb</guid>
+  <pubDate>Tue, 29 Dec 2026 15:35:00 GMT</pubDate>
   <description><![CDATA[
 <div style="font-family:Arial,sans-serif;line-height:1.6;color:#172033;">
-  <h2>Ihre Rechnung 211651980 - Lexware Software &amp; Service</h2>
+  <h2>Persönliche Aufforderung</h2>
 
   <p>
-    <strong>Meldungs-ID:</strong> 2026-10-21-0657<br>
+    <strong>Meldungs-ID:</strong> 2026-12-29-3786<br>
     <strong>Status:</strong> open<br>
-    <strong>Gemeldet von:</strong> Heinz Hempel<br>
-    <strong>Datum der Meldung:</strong> 2026-10-21T10:04<br>
-    <strong>Datum der E-Mail:</strong> 2026-10-21T10:04<br>
-    <strong>Absender:</strong> &quot;Lexware GmbH &amp; Co. KG&quot; &lt;info@autohaus-walther.de&gt;
+    <strong>Gemeldet von:</strong> --<br>
+    <strong>Datum der Meldung:</strong> 2026-12-29T15:35<br>
+    <strong>Datum der E-Mail:</strong> 2026-12-29T15:35<br>
+    <strong>Absender:</strong> N26 Kontakt &lt;info@piese.pentagon2000.ro&gt;
   </p>
 
   
 <p>
   <strong>Gefährlicher Link:</strong><br>
-  <code>hxxps://seevideo.top/rechnung-5001g.php?t=max.mustermann@domain.xx&amp;amp;k=hex-code</code>
+  <code>hxxps[:]//www[.]google[.]com/share.google?q=rXXZAAMtQfuhMjOZZ&amp;d=20261221&amp;id=[personifizierte ID]</code>
 </p>
 
 
   <p>
     <strong>Beschreibung:</strong><br>
-    Die URL enthält personenbezogene Informationen diese wurden anonymisiert.
-[max.mustermann@domain.xx]
-[hex-code]
+    In der URL versteckt sich eine personifizierte ID (16 Zeichen)
   </p>
 
   
 <p>
   <strong>Maßnahmen des Nutzers:</strong><br>
-  Die Mail sollte vom Posteingang gelöscht werden.
+  Den Link nicht anklicken und Keine Zugangsdaten eingeben.
 </p>
 
 
   
 <p>
   <img
-    src="https://hapela.github.io/phishing-tracker/reports/2026-10-21-0657.png"
+    src="https://hapela.github.io/phishing-tracker/reports/2026-12-29-3786.png"
     alt="Screenshot zur Meldung"
     style="max-width:100%;height:auto;border-radius:12px;"
   >
@@ -63,7 +61,7 @@
   <title>⚠️ Dringende meldung eines gefälschten Kontos</title>
   <link>https://hapela.github.io/phishing-tracker/#meldung-2026-08-101</link>
   <guid isPermaLink="false">2026-08-101-isb</guid>
-  <pubDate>Wed, 21 Oct 2026 08:19:31 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 14:46:46 GMT</pubDate>
   <description><![CDATA[
 <div style="font-family:Arial,sans-serif;line-height:1.6;color:#172033;">
   <h2>⚠️ Dringende meldung eines gefälschten Kontos</h2>
@@ -97,110 +95,10 @@
 </item>
 
 <item>
-  <title>Erforderliche Maßnahme: Schließen Sie die Identitätsprüfung ab.</title>
-  <link>https://hapela.github.io/phishing-tracker/#meldung-2026-09-10-6780</link>
-  <guid isPermaLink="false">2026-09-10-6780-isb</guid>
-  <pubDate>Wed, 21 Oct 2026 08:19:31 GMT</pubDate>
-  <description><![CDATA[
-<div style="font-family:Arial,sans-serif;line-height:1.6;color:#172033;">
-  <h2>Erforderliche Maßnahme: Schließen Sie die Identitätsprüfung ab.</h2>
-
-  <p>
-    <strong>Meldungs-ID:</strong> 2026-09-10-6780<br>
-    <strong>Status:</strong> open<br>
-    <strong>Gemeldet von:</strong> <br>
-    <strong>Datum der Meldung:</strong> <br>
-    <strong>Datum der E-Mail:</strong> <br>
-    <strong>Absender:</strong> CommerzBank &lt;webmaster@4623e6f17e.nxcli.io&gt;
-  </p>
-
-  
-<p>
-  <strong>Gefährlicher Link:</strong><br>
-  <code>https://notifications.googleapis.com/email/redirect?t=....&amp;s=......</code>
-</p>
-
-
-  <p>
-    <strong>Beschreibung:</strong><br>
-    
-  </p>
-
-  
-<p>
-  <strong>Maßnahmen des Nutzers:</strong><br>
-  
-</p>
-
-
-  
-<p>
-  <img
-    src="https://hapela.github.io/phishing-tracker/reports/2026-09-10-6780.png"
-    alt="Screenshot zur Meldung"
-    style="max-width:100%;height:auto;border-radius:12px;"
-  >
-</p>
-
-</div>
-]]></description>
-</item>
-
-<item>
-  <title>Ihre Steuerrückerstattung wartet auf Bestätigung</title>
-  <link>https://hapela.github.io/phishing-tracker/#meldung-2026-09-06-0506</link>
-  <guid isPermaLink="false">2026-09-06-0506-isb</guid>
-  <pubDate>Wed, 21 Oct 2026 08:19:31 GMT</pubDate>
-  <description><![CDATA[
-<div style="font-family:Arial,sans-serif;line-height:1.6;color:#172033;">
-  <h2>Ihre Steuerrückerstattung wartet auf Bestätigung</h2>
-
-  <p>
-    <strong>Meldungs-ID:</strong> 2026-09-06-0506<br>
-    <strong>Status:</strong> open<br>
-    <strong>Gemeldet von:</strong> <br>
-    <strong>Datum der Meldung:</strong> <br>
-    <strong>Datum der E-Mail:</strong> <br>
-    <strong>Absender:</strong> MeinEIster &lt;egodinezh1@miumg.edu.gt&gt;
-  </p>
-
-  
-<p>
-  <strong>Gefährlicher Link:</strong><br>
-  <code>hxxps[:]//www.google.com/share.google?q=BDAWFBlvI85SDJzoN</code>
-</p>
-
-
-  <p>
-    <strong>Beschreibung:</strong><br>
-    
-  </p>
-
-  
-<p>
-  <strong>Maßnahmen des Nutzers:</strong><br>
-  
-</p>
-
-
-  
-<p>
-  <img
-    src="https://hapela.github.io/phishing-tracker/reports/2026-09-06-0506.png"
-    alt="Screenshot zur Meldung"
-    style="max-width:100%;height:auto;border-radius:12px;"
-  >
-</p>
-
-</div>
-]]></description>
-</item>
-
-<item>
   <title>EXTERN: SPAM-Verdacht BITBW: Rechnung zu Ihre T-DE-2026-0847_August_2026</title>
   <link>https://hapela.github.io/phishing-tracker/#meldung-2026-09-08-0675</link>
   <guid isPermaLink="false">2026-09-08-0675-isb</guid>
-  <pubDate>Wed, 21 Oct 2026 08:19:31 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 14:46:46 GMT</pubDate>
   <description><![CDATA[
 <div style="font-family:Arial,sans-serif;line-height:1.6;color:#172033;">
   <h2>EXTERN: SPAM-Verdacht BITBW: Rechnung zu Ihre T-DE-2026-0847_August_2026</h2>
@@ -247,27 +145,27 @@
 </item>
 
 <item>
-  <title>Das ist ein Test</title>
-  <link>https://hapela.github.io/phishing-tracker/#meldung-2026-09-02-4558-1</link>
-  <guid isPermaLink="false">2026-09-02-4558-1-isb</guid>
-  <pubDate>Wed, 21 Oct 2026 08:19:31 GMT</pubDate>
+  <title>Erforderliche Maßnahme: Schließen Sie die Identitätsprüfung ab.</title>
+  <link>https://hapela.github.io/phishing-tracker/#meldung-2026-09-10-6780</link>
+  <guid isPermaLink="false">2026-09-10-6780-isb</guid>
+  <pubDate>Tue, 29 Dec 2026 14:46:46 GMT</pubDate>
   <description><![CDATA[
 <div style="font-family:Arial,sans-serif;line-height:1.6;color:#172033;">
-  <h2>Das ist ein Test</h2>
+  <h2>Erforderliche Maßnahme: Schließen Sie die Identitätsprüfung ab.</h2>
 
   <p>
-    <strong>Meldungs-ID:</strong> 2026-09-02-4558-1<br>
+    <strong>Meldungs-ID:</strong> 2026-09-10-6780<br>
     <strong>Status:</strong> open<br>
     <strong>Gemeldet von:</strong> <br>
     <strong>Datum der Meldung:</strong> <br>
     <strong>Datum der E-Mail:</strong> <br>
-    <strong>Absender:</strong> Tester@test.de
+    <strong>Absender:</strong> CommerzBank &lt;webmaster@4623e6f17e.nxcli.io&gt;
   </p>
 
   
 <p>
   <strong>Gefährlicher Link:</strong><br>
-  <code>gle.de</code>
+  <code>https://notifications.googleapis.com/email/redirect?t=....&amp;s=......</code>
 </p>
 
 
@@ -286,7 +184,7 @@
   
 <p>
   <img
-    src="https://hapela.github.io/phishing-tracker/reports/2026-09-02-4558.png"
+    src="https://hapela.github.io/phishing-tracker/reports/2026-09-10-6780.png"
     alt="Screenshot zur Meldung"
     style="max-width:100%;height:auto;border-radius:12px;"
   >
@@ -300,7 +198,7 @@
   <title>Verlieren Sie nicht den Zugriff auf ChatGPT Plus</title>
   <link>https://hapela.github.io/phishing-tracker/#meldung-2026-09-02-4375</link>
   <guid isPermaLink="false">2026-09-02-4375-isb</guid>
-  <pubDate>Wed, 21 Oct 2026 08:19:31 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 14:46:46 GMT</pubDate>
   <description><![CDATA[
 <div style="font-family:Arial,sans-serif;line-height:1.6;color:#172033;">
   <h2>Verlieren Sie nicht den Zugriff auf ChatGPT Plus</h2>
@@ -347,10 +245,110 @@
 </item>
 
 <item>
+  <title>Das ist ein Test</title>
+  <link>https://hapela.github.io/phishing-tracker/#meldung-2026-09-02-4558-1</link>
+  <guid isPermaLink="false">2026-09-02-4558-1-isb</guid>
+  <pubDate>Tue, 29 Dec 2026 14:46:46 GMT</pubDate>
+  <description><![CDATA[
+<div style="font-family:Arial,sans-serif;line-height:1.6;color:#172033;">
+  <h2>Das ist ein Test</h2>
+
+  <p>
+    <strong>Meldungs-ID:</strong> 2026-09-02-4558-1<br>
+    <strong>Status:</strong> open<br>
+    <strong>Gemeldet von:</strong> <br>
+    <strong>Datum der Meldung:</strong> <br>
+    <strong>Datum der E-Mail:</strong> <br>
+    <strong>Absender:</strong> Tester@test.de
+  </p>
+
+  
+<p>
+  <strong>Gefährlicher Link:</strong><br>
+  <code>gle.de</code>
+</p>
+
+
+  <p>
+    <strong>Beschreibung:</strong><br>
+    
+  </p>
+
+  
+<p>
+  <strong>Maßnahmen des Nutzers:</strong><br>
+  
+</p>
+
+
+  
+<p>
+  <img
+    src="https://hapela.github.io/phishing-tracker/reports/2026-09-02-4558.png"
+    alt="Screenshot zur Meldung"
+    style="max-width:100%;height:auto;border-radius:12px;"
+  >
+</p>
+
+</div>
+]]></description>
+</item>
+
+<item>
+  <title>Ihre Steuerrückerstattung wartet auf Bestätigung</title>
+  <link>https://hapela.github.io/phishing-tracker/#meldung-2026-09-06-0506</link>
+  <guid isPermaLink="false">2026-09-06-0506-isb</guid>
+  <pubDate>Tue, 29 Dec 2026 14:46:46 GMT</pubDate>
+  <description><![CDATA[
+<div style="font-family:Arial,sans-serif;line-height:1.6;color:#172033;">
+  <h2>Ihre Steuerrückerstattung wartet auf Bestätigung</h2>
+
+  <p>
+    <strong>Meldungs-ID:</strong> 2026-09-06-0506<br>
+    <strong>Status:</strong> open<br>
+    <strong>Gemeldet von:</strong> <br>
+    <strong>Datum der Meldung:</strong> <br>
+    <strong>Datum der E-Mail:</strong> <br>
+    <strong>Absender:</strong> MeinEIster &lt;egodinezh1@miumg.edu.gt&gt;
+  </p>
+
+  
+<p>
+  <strong>Gefährlicher Link:</strong><br>
+  <code>hxxps[:]//www.google.com/share.google?q=BDAWFBlvI85SDJzoN</code>
+</p>
+
+
+  <p>
+    <strong>Beschreibung:</strong><br>
+    
+  </p>
+
+  
+<p>
+  <strong>Maßnahmen des Nutzers:</strong><br>
+  
+</p>
+
+
+  
+<p>
+  <img
+    src="https://hapela.github.io/phishing-tracker/reports/2026-09-06-0506.png"
+    alt="Screenshot zur Meldung"
+    style="max-width:100%;height:auto;border-radius:12px;"
+  >
+</p>
+
+</div>
+]]></description>
+</item>
+
+<item>
   <title>Mail-Phishing</title>
   <link>https://hapela.github.io/phishing-tracker/#meldung-2026-08-002</link>
   <guid isPermaLink="false">2026-08-002-isb</guid>
-  <pubDate>Wed, 21 Oct 2026 08:19:31 GMT</pubDate>
+  <pubDate>Tue, 29 Dec 2026 14:46:46 GMT</pubDate>
   <description><![CDATA[
 <div style="font-family:Arial,sans-serif;line-height:1.6;color:#172033;">
   <h2>Mail-Phishing</h2>
@@ -387,6 +385,58 @@
 <p>
   <img
     src="https://hapela.github.io/phishing-tracker/reports/screenshots/2026-08-001-mail.png"
+    alt="Screenshot zur Meldung"
+    style="max-width:100%;height:auto;border-radius:12px;"
+  >
+</p>
+
+</div>
+]]></description>
+</item>
+
+<item>
+  <title>Ihre Rechnung 211651980 - Lexware Software &amp; Service</title>
+  <link>https://hapela.github.io/phishing-tracker/#meldung-2026-10-21-0657</link>
+  <guid isPermaLink="false">2026-10-21-0657-isb</guid>
+  <pubDate>Wed, 21 Oct 2026 10:04:00 GMT</pubDate>
+  <description><![CDATA[
+<div style="font-family:Arial,sans-serif;line-height:1.6;color:#172033;">
+  <h2>Ihre Rechnung 211651980 - Lexware Software &amp; Service</h2>
+
+  <p>
+    <strong>Meldungs-ID:</strong> 2026-10-21-0657<br>
+    <strong>Status:</strong> open<br>
+    <strong>Gemeldet von:</strong> Heinz Hempel<br>
+    <strong>Datum der Meldung:</strong> 2026-10-21T10:04<br>
+    <strong>Datum der E-Mail:</strong> 2026-10-21T10:04<br>
+    <strong>Absender:</strong> &quot;Lexware GmbH &amp; Co. KG&quot; &lt;info@autohaus-walther.de&gt;
+  </p>
+
+  
+<p>
+  <strong>Gefährlicher Link:</strong><br>
+  <code>hxxps://seevideo.top/rechnung-5001g.php?t=max.mustermann@domain.xx&amp;amp;k=hex-code</code>
+</p>
+
+
+  <p>
+    <strong>Beschreibung:</strong><br>
+    Die URL enthält personenbezogene Informationen diese wurden anonymisiert.
+[max.mustermann@domain.xx]
+[hex-code]
+  </p>
+
+  
+<p>
+  <strong>Maßnahmen des Nutzers:</strong><br>
+  Die Mail sollte vom Posteingang gelöscht werden.
+</p>
+
+
+  
+<p>
+  <img
+    src="https://hapela.github.io/phishing-tracker/reports/2026-10-21-0657.png"
     alt="Screenshot zur Meldung"
     style="max-width:100%;height:auto;border-radius:12px;"
   >
