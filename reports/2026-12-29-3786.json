@@ -9,7 +9,7 @@
       "betreff": "Persönliche Aufforderung",
       "beschreibung_ISB": "In der URL versteckt sich eine personifizierte ID (16 Zeichen)",
       "beschreibung_nutzer": "",
-      "Maßnahmen_nutzer": "Den Link nicht anklicken und Keine Zugangsdaten eingeben.",
+      "Maßnahmen_nutzer": "Den Link nicht anklicken und keine Zugangsdaten eingeben.",
       "status": "open",
       "gefaehrlicher_link": "hxxps[:]//www[.]google[.]com/share.google?q=rXXZAAMtQfuhMjOZZ&d=20261221&id=[personifizierte ID]",
       "screenshot": "reports/2026-12-29-3786.png"
